@@ -1,0 +1,4 @@
+packages:
+  - 'go-service'
+allowBuilds:
+  esbuild: true

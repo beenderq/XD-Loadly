@@ -1,0 +1,49 @@
+{
+  "app": {
+    "title": "XD Loadly",
+    "subtitle": "Установка приложений iOS"
+  },
+  "nav": {
+    "search": "Поиск приложений",
+    "devices": "Устройства",
+    "appLibrary": "Медиатека IPA",
+    "signing": "Подпись",
+    "editor": "Редактор IPA",
+    "plist": "Редактор plist",
+    "settings": "Настройки",
+    "debug": "Диагностика"
+  },
+  "common": {
+    "error": "Ошибка",
+    "success": "Готово",
+    "loading": "Загрузка…",
+    "cancel": "Отмена",
+    "confirm": "Подтвердить",
+    "close": "Закрыть",
+    "save": "Сохранить",
+    "delete": "Удалить",
+    "version": "Версия",
+    "fileSize": "Размер файла",
+    "bundleId": "Идентификатор приложения",
+    "retry": "Повторить",
+    "minimumOS": "Минимальная версия iOS",
+    "noData": "Нет данных",
+    "refresh": "Обновить",
+    "installing": "Установка",
+    "completed": "Завершено"
+  },
+  "installer": {
+    "readyToInstall": "Готово к установке",
+    "selectDevice": "Выберите iPhone",
+    "noDevices": "iPhone не найден",
+    "waitingForDevice": "Подключите iPhone и подтвердите доверие этому компьютеру",
+    "openIpaget": "Открыть XD Loadly"
+  },
+  "loader": {
+    "initializing": "Запуск…",
+    "loading": "Загрузка XD Loadly…",
+    "loadingSettings": "Загрузка настроек…",
+    "startingBackend": "Запуск службы установки…",
+    "connectingService": "Подключение к службе…"
+  }
+}

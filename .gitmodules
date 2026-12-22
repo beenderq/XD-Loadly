@@ -1,0 +1,3 @@
+[submodule "go-service/vendors/go-ios"]
+	path = go-service/vendors/go-ios
+	url = https://github.com/ipaget/go-ios.git
